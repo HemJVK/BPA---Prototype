@@ -1,0 +1,5 @@
+{
+  "name": "Agentic Process Automation Demo",
+  "description": "A web application demonstrating an Agentic Process Automation (APA) workflow using LLMs, simulating a multi-step corporate task that requires AI generation and user approval.",
+  "requestFramePermissions": []
+}
